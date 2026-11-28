@@ -7,7 +7,6 @@ Live site: [https://pazzyb.github.io/NOTPINK/index.html](https://pazzyb.github.i
 ---
 ## 📚 Table of Contents
 
-
 1. [Project Overview](#project-overview)
 2. [UX](#1-ux)
    - [Project Goals](#project-goals)
@@ -242,11 +241,13 @@ Potential improvements include:
 - Website design and development: M
 - Framework: [Bootstrap](https://getbootstrap.com/)
 - Icons: [Bootstrap Icons](https://icons.getbootstrap.com/)
-- References: [W3Schools](https://www.w3schools.com/)
+- Reference:
+  -  [W3Schools](https://www.w3schools.com/)
+  - [GitHub Learn](https://learn.github.com/)
 - Deployment: [GitHub Pages](https://pages.github.com/)
 
 ### Code
-
+---
 
 **Nav bar**
 
