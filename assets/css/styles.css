@@ -44,17 +44,6 @@
     padding-top: 60px;
 }
 
-/* Album cover spacing */
-.album-img {
-    padding-top: 20px;
-}
-
-#merch {
-    padding-top: 140px;
-    margin-bottom: 60px;
-    text-align: center;
-}
-
 #about {
     scroll-margin-top: 70px;
 }
@@ -62,19 +51,34 @@
 #music {
     scroll-margin-top: 110px;
 }
+
+/* Album cover spacing */
+.album-img {
+    padding-top: 20px;
+}
+
 /* --------------------------------------- MERCH STORE ------------------------------------------------*/
-/* Merch store item cards */
+
+.merch-main {
+    padding-bottom: 60px;
+}
+
+/* Merch heading and store cards format */
+#merch {
+    padding-top: 140px;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
 .card-text {
     text-align: center;
 }
 
-.merch {
+/* .merch {
     background-image: url("../images/notpink_photo.jpeg");
-
-}
+} */
 
 /* --------------------------------------- FOOTER ------------------------------------------------*/
-
 
 #name, #email {
     width: 300px;
