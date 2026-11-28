@@ -74,6 +74,13 @@
     text-align: center 
 }
 
+.card-img-top:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  z-index: 10;
+}
+/* .card-img-top:hover */
+
 /* .merch {
     background-image: url("../images/notpink_photo.jpeg");
 } */
