@@ -6,7 +6,10 @@
     justify-content: center;
 }
 
-/* --------------------------------------- NAVBAR LAYOUT ------------------------------------------------*/
+/* --------------------------------------- Home page ------------------------------------------------*/
+
+
+/* ----- Navbar Layout ----- */
 
 /* Navbar brand */
 .navbar-brand>h1 {
@@ -57,6 +60,60 @@
     padding-top: 20px;
 }
 
+
+/* ------ Form Section ----- */
+#signup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 3rem 1rem;
+    background-image: url("../images/notpink_photo.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#signup-form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: rgba(72, 71, 71, 0.415);
+    border-radius: 8px;
+    color: #c8c5c5;
+}
+
+#signup-form h5 {
+    text-align: center;
+}
+
+#signup-form .text-input {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#signup-form label {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#signup-form .join-button {
+    display: block;
+    margin: 1rem auto 0;
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
 /* --------------------------------------- MERCH STORE ------------------------------------------------*/
 
 .merch-main {
@@ -76,7 +133,7 @@
 
 .card-img-top:hover {
   transform: scale(1.05);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 12px 24px rgb(255, 255, 255);
   z-index: 10;
 }
 /* .card-img-top:hover */
