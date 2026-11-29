@@ -76,7 +76,8 @@
 }
 
 #signup-form {
-    max-width: 500px;
+    width: 90%;
+    max-width: 600px;
     margin: 0 auto;
     padding: 2rem;
     background: rgba(72, 71, 71, 0.415);
@@ -137,11 +138,6 @@
   box-shadow: 0 12px 24px rgb(255, 255, 255);
   z-index: 10;
 }
-/* .card-img-top:hover */
-
-/* .merch {
-    background-image: url("../images/notpink_photo.jpeg");
-} */
 
 /* --------------------------------------- FOOTER ------------------------------------------------*/
 
