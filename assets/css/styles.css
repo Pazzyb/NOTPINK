@@ -60,7 +60,6 @@
     padding-top: 20px;
 }
 
-
 /* ------ Form Section ----- */
 #signup {
     display: flex;
@@ -155,8 +154,8 @@
     text-align: center;
 }
 
-.card-text {
-    text-align: center 
+.card-text, .card-title {
+    text-align: center;
 }
 
 .card-img-top:hover {
