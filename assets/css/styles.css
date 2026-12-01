@@ -1,35 +1,66 @@
-/* Imported Google Fonts for font-styling */
+/* --------------------------------------- Global Styles --------------------------------------- */
 
-@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
-
-* {
-    justify-content: center;
+body {
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
-/* --------------------------------------- Home page ------------------------------------------------*/
+.skip-link:focus {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 1100;
+    padding: 0.5rem 1rem;
+    background-color: #111111;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    text-decoration: none;
+}
 
+h1,
+.hero-title,
+.page-title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
 
-/* ----- Navbar Layout ----- */
+h2,
+.section-heading {
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
 
-/* Navbar brand */
-.navbar-brand>h1 {
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #c084fc;
+    outline-offset: 2px;
+}
+
+/* --------------------------------------- Navbar Layout --------------------------------------------- */
+
+.navbar-brand {
     font-family: "BBH Bogle", sans-serif;
     font-weight: 400;
     font-style: normal;
+    font-size: 2rem;
 }
 
-/* Navbar section */
-.navbar>.container,
-.navbar>.container-fluid,
-.navbar>.container-lg,
-.navbar>.container-md,
-.navbar>.container-sm,
-.navbar>.container-xl,
-.navbar>.container-xxl {
+.navbar > .container,
+.navbar > .container-fluid,
+.navbar > .container-lg,
+.navbar > .container-md,
+.navbar > .container-sm,
+.navbar > .container-xl,
+.navbar > .container-xxl {
     display: flex;
     flex-wrap: inherit;
     align-items: center;
-    justify-content: space-between; 
+    justify-content: space-between;
 }
 
 #navbarNav {
@@ -42,32 +73,56 @@
     }
 }
 
-/* Hero image padding top for homepage */
+/* --------------------------------------- Home Page ------------------------------------------------- */
+
+/* Hero image  */
 .hero-img {
     padding-top: 60px;
 }
 
-#about {
-    scroll-margin-top: 70px;
+/* Bandname colour emphasis */
+.hero-title > em,
+.band-description > em {
+    color: yellow;
 }
 
+/* Jump to page section */
 #music {
     scroll-margin-top: 110px;
 }
 
-/* Album cover spacing */
+/* Band description styling */
+.band-description {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .album-img {
     padding-top: 20px;
 }
 
-/* ------ Form Section ----- */
+/* CTA Section */
+
+.cta-btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-btn:hover,
+.cta-btn:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ----- Signup Form Section ----- */
+
 #signup {
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
     min-height: 100vh;
-    padding: 3rem 1rem;
-    background-image: url("../images/notpink_bw_photo.webp");
+    padding: 3rem 5rem 0; 
+    background-image: url("../images/notpink-bw-photo.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -76,96 +131,205 @@
 
 #signup-form {
     width: 90%;
-    max-width: 400px;
+    max-width: 420px;
     margin: 0 auto;
     padding: 2rem;
-    background: rgba(72, 71, 71, 0.415);
+    background: rgba(24, 24, 24, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 8px;
     color: #fffdfd;
 }
 
-#signup-form h5 {
+#signup-form h2,
+#signup-form p {
     text-align: center;
 }
 
-#signup-form .text-input {
-    background-color: transparent;
-    border: 1px solid #fff;
-    color: #fff;
-    display: block;
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 400px;
-    margin: 0 auto;
+#signup-form .form-field {
+    margin-bottom: 1rem;
 }
 
 #signup-form label {
     display: block;
     width: 100%;
     max-width: 400px;
-    margin: 0 auto;
+    margin: 0 auto 0.35rem;
     text-align: left;
+    font-weight: 500;
+}
+
+#signup-form .text-input {
+    background-color: rgba(0, 0, 0, 0.35);
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    color: #ffffff;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0.5rem 0.75rem;
 }
 
 #signup-form .join-button {
     display: block;
-    margin: 1rem auto 0;
+    margin: 1.25rem auto 0;
+    padding: 0.55rem 1.75rem;
     background-color: transparent;
-    border: 1px solid #fff;
-    color: #fff;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-
-/* ----- Gallery ----- */
-#carouselExample {
-    margin-top: 70px; 
+#signup-form .join-button:hover,
+#signup-form .join-button:focus-visible {
+    background-color: #ffffff;
+    color: #111111;
+    transform: translateY(-1px);
 }
 
-#carouselExample .carousel-item img {
+/* --------------------------------------- Gallery Page ---------------------------------------------- */
+
+.gallery-main {
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+.gallery-intro {
+    max-width: 650px;
+    margin: 0.75rem auto 1.5rem;
+    color: #d1d5db;
+}
+
+#galleryCarousel {
+    margin-top: 1rem;
+}
+
+.gallery-figure {
+    margin: 0;
+}
+
+#galleryCarousel .carousel-item img {
     width: 100%;
-    height: 75vh;
+    height: 70vh;
     object-fit: contain;
 }
 
-#carouselExample .carousel-control-prev,
-#carouselExample .carousel-control-next {
-    top: 50%;
+.gallery-caption {
+    text-align: center;
+    padding: 1rem 1.5rem 0.5rem;
+    color: #f3f4f6;
+    font-size: 1rem;
+}
+
+#galleryCarousel .carousel-control-prev,
+#galleryCarousel .carousel-control-next {
+    top: 45%;
     bottom: auto;
     width: 3rem;
     height: 3rem;
     margin: 0 1rem;
     transform: translateY(-50%);
-    background-color: rgba(0, 0, 0, 0.7);
+    background-color: rgba(0, 0, 0, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.35);
     border-radius: 50%;
     opacity: 1;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
+#galleryCarousel .carousel-control-prev:hover,
+#galleryCarousel .carousel-control-next:hover,
+#galleryCarousel .carousel-control-prev:focus-visible,
+#galleryCarousel .carousel-control-next:focus-visible {
+    background-color: rgba(192, 132, 252, 0.85);
+}
 
-/* --------------------------------------- MERCH STORE ------------------------------------------------*/
+/* --------------------------------------- Merch Store Page ------------------------------------------ */
 
 .merch-main {
     padding-bottom: 60px;
 }
 
-/* Merch heading and store cards format */
 #merch {
-    padding-top: 140px;
-    margin-bottom: 60px;
+    padding-top: 130px;
+    margin-bottom: 2.5rem;
     text-align: center;
 }
 
-.card-text, .card-title {
+.merch-card {
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.merch-card:hover,
+.merch-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(255, 255, 255, 0.22);
+}
+
+.card-img-wrapper {
+    overflow: hidden;
+}
+
+.merch-card .card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.merch-card:hover .card-img-top,
+.merch-card:focus-within .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-text,
+.card-title {
     text-align: center;
 }
 
-.card-img-top:hover {
-  transform: scale(1.05);
-  box-shadow: 0 12px 24px rgb(255, 255, 255);
-  z-index: 10;
+.merch-btn {
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-/* --------------------------------------- FOOTER ------------------------------------------------*/
+.merch-btn:hover,
+.merch-btn:focus-visible {
+    background-color: #212529;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* --------------------------------------- Footer ---------------------------------------------------- */
 
 .social-icons a {
-    color:black;
+    color: #111111;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.25rem;
+    border-radius: 4px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icons a:hover,
+.social-icons a:focus-visible {
+    color: #6b21a8;
+    transform: translateY(-2px);
+}
+
+/* --------------------------------------- Responsiveness ------------------------------------- */
+
+@media (min-width: 768px) {
+    h1,
+    .hero-title,
+    .page-title {
+        font-size: 2.75rem;
+    }
+
+    h2,
+    .section-heading {
+        font-size: 2rem;
+    }
 }

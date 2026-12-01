@@ -4,32 +4,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>!NOTPINK</title>
-    <meta>
-    <!-- favicon -->
+    <title>!NOTPINK | Official Band Website</title>
+    <meta name="description"
+        content="Meet !NOTPINK, discover Echoes in the Static, browse band photos and merchandise, and sign up for updates.">
+    <meta property="og:title" content="!NOTPINK | Official Band Website">
+    <meta property="og:description"
+        content="Meet !NOTPINK, discover Echoes in the Static, browse band photos and merchandise, and sign up for updates.">
+    <meta property="og:image" content="https://pazzyb.github.io/NOTPINK/assets/images/notpink-photo.webp">
+    <meta property="og:url" content="https://pazzyb.github.io/NOTPINK/">
+    <meta property="og:type" content="website">
+    <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <!-- Bootstrap framework -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon/favicon-96x96.png">
+    <link rel="manifest" href="assets/favicon/site.webmanifest">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 framework -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <!-- Bootstrap Icons CDN -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- Stylesheet -->
-    <link rel="Stylesheet" href="assets/css/styles.css">
-
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body>
-    <header>
+    <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
 
+    <header>
         <!-- Navbar section -->
-        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top" aria-label="Main navigation">
             <div class="container">
                 <a class="navbar-brand" href="index.html">
-                    <h1>!NOTPINK</h1>
+                    <span>!NOTPINK</span>
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -58,27 +68,24 @@
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
+        <!-- Hero and band introduction section -->
+        <section id="about" class="hero-section bg-dark text-light text-center" aria-labelledby="hero-heading">
+            <div class="container-fluid px-0">
+                <img src="assets/images/notpink-photo.webp" class="hero-img img-fluid w-100"
+                    alt="Black-and-white photograph of the four members of !NOTPINK standing together."
+                    fetchpriority="high">
+            </div>
 
-        <!-- Hero section -->
-        <div class="container-fluid px-0">
-            <img src="assets/images/notpink_photo.webp" class="hero-img img-fluid"
-                alt="Black/White photo of the band" height="460px" width="100%" fetchpriority="high">
-        </div>
+            <div class="container py-5">
+                <h1 id="hero-heading" class="hero-title">We're <em>!NOTPINK</em></h1>
 
-        <!-- About the band section -->
-        <section id="about">
-            <div class="container-fluid text-center bg-dark text-light py-5">
-
-                <h2>WE'RE !NOTPINK. WE DON'T DO ORDINARY.</h2>
-
-                <p class="lead mt-4">
-                    Four musicians. One unapologetic sound.
-                    Zero interest in playing by the rules.
+                <p class="hero-tagline lead mt-3">
+                    We don't do ordinary. Zero interest in playing by the rules.
                 </p>
 
-                <p class="mx-auto" style="max-width: 750px;">
-                    !NOTPINK is a female rock band bringing raw energy,
+                <p class="band-description mt-3">
+                    Rock band bringing raw energy,
                     fierce attitude and a fresh edge to modern rock.
                     Blending powerful vocals, gritty guitar riffs,
                     driving basslines and explosive drums, we're here
@@ -89,90 +96,90 @@
                 <p class="fw-bold mt-4">
                     We're not here to fit in. We're here to turn it up.
                 </p>
-
-                <section>
-                    <img src="assets/images/notpink_1.webp" class="border img-fluid" alt="gif of band">
-                </section>
-
+            </div>
+            <!-- Video of band -->
+            <div class="">
+                <video width="100%" controls>
+                    <source src="assets/video/notpink-video.mp4" type="video/mp4">
+                </video>
             </div>
         </section>
 
-        <!-- CTA section -->
-        <section id="music">
-            <div class="container px-0 my-5 text-center">
-
-                <h2>
+        <!-- Album CTA section -->
+        <section id="music" aria-labelledby="music-heading">
+            <div class="container px-3 my-5 text-center">
+                <h2 id="music-heading" class="section-heading">
                     NEW ALBUM OUT NOW:
                     <span class="d-block d-md-inline">"ECHOES IN THE STATIC"</span>
                 </h2>
-                <img src="assets/images/NOTPINK-22.webp" class="album-img img-fluid" alt="Album cover" width="400px">
-                <br>
-                <br>
-                <p>Stream the full record across all platforms or grab a physical vinyl copy from our merch store!
+                <img src="assets/images/notpink-22.webp" class="album-img img-fluid"
+                    alt="Album cover for Echoes in the Static by !NOTPINK, featuring the band name and album title."
+                    width="400" />
+                <p class="mt-4">
+                    Stream the full record across all platforms or grab a physical vinyl copy from our merch store!
                 </p>
 
-                <a href="https://spotify.com" target="_blank" class="btn btn-dark">Listen Now</a>
-                <a href="merch.html" class="btn btn-light border-secondary">Merch Store</a>
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-3">
+                    <a href="https://open.spotify.com/search/NOTPINK%20Echoes%20in%20the%20Static" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-dark cta-btn"
+                        aria-label="Search for !NOTPINK on Spotify (opens in a new tab)">Listen on Spotify</a>
+                    <a href="merch.html" class="btn btn-light border-secondary cta-btn">Merch Store</a>
+                </div>
             </div>
         </section>
 
-        <!-- Sign-up form -->
-        <section id="signup">
+        <!-- Sign-up section -->
+        <section id="signup" aria-labelledby="signup-heading">
             <form id="signup-form" method="POST" action="https://formdump.codeinstitute.net">
-                <h5>Sign up to us!</h5>
-                <label for="name">Name</label>
-                <input type="text" name="name" id="name" class="text-input" required>
-                <br>
-                <label for="email-address">Email</label>
-                <input type="email" name="email_address" id="email-address" class="text-input" required>
-                <br>
+                <h2 id="signup-heading" class="section-heading">Sign up for updates</h2>
+                <p>Get news about !NOTPINK, new music, merchandise and live dates.</p>
+
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" name="name" id="name" class="text-input" autocomplete="name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email-address">Email</label>
+                    <input type="email" name="email_address" id="email-address" class="text-input" autocomplete="email"
+                        required>
+                </div>
+
                 <button type="submit" class="join-button">Rock On</button>
+
             </form>
-
         </section>
-
     </main>
-    <!----- Footer section ------>
 
-    <!-- Social links -->
-    <div class="social-icons d-flex justify-content-center py-4 gap-5">
-        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <i class="bi bi-facebook fs-4"></i>
-        </a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-            <i class="bi bi-instagram fs-4"></i>
-        </a>
-        <a href="https://whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-            <i class="bi bi-whatsapp fs-4"></i>
-        </a>
-        <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
-            <i class="bi bi-twitter-x fs-4"></i>
-        </a>
-    </div>
-    <hr>
-    <footer class="text-center py-3">
-        <div class="container">
-            <small>&copy; 2026 !NOTPINK.<br> All rights reserved. This website is a student project created for
+    <!-- Footer section -->
+    <footer class="site-footer text-center">
+        <div class="social-icons d-flex justify-content-center py-4 gap-5">
+            <a href="https://www.facebook.com/notpinkband" target="_blank" rel="noopener noreferrer"
+                aria-label="Follow !NOTPINK on Facebook (opens in a new tab)">
+                <i class="bi bi-facebook fs-4" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/notpinkband" target="_blank" rel="noopener noreferrer"
+                aria-label="Follow !NOTPINK on Instagram (opens in a new tab)">
+                <i class="bi bi-instagram fs-4" aria-hidden="true"></i>
+            </a>
+            <a href="https://whatsapp.com/channel/notpinkband" target="_blank" rel="noopener noreferrer"
+                aria-label="Join the !NOTPINK WhatsApp channel (opens in a new tab)">
+                <i class="bi bi-whatsapp fs-4" aria-hidden="true"></i>
+            </a>
+            <a href="https://x.com/notpinkband" target="_blank" rel="noopener noreferrer"
+                aria-label="Follow !NOTPINK on X (opens in a new tab)">
+                <i class="bi bi-twitter-x fs-4" aria-hidden="true"></i>
+            </a>
+        </div>
+        <hr class="my-0">
+        <div class="container py-3">
+            <small>&copy; 2026 <em>!NOTPINK.</em><br> All rights reserved. This website is a student project created for
                 educational purposes only.</small>
         </div>
-
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
-
-    </script>
-
-    <script>
-        document.querySelectorAll(".navbar .nav-link").forEach((link) => {
-            link.addEventListener("click", () => {
-                const collapse = link.closest(".navbar").querySelector(".navbar-collapse");
-
-                if (collapse.classList.contains("show")) {
-                    bootstrap.Collapse.getOrCreateInstance(collapse).hide();
-                }
-            });
-        });
     </script>
 </body>
 
