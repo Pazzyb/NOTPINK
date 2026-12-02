@@ -102,18 +102,6 @@ input:focus-visible {
     padding-top: 20px;
 }
 
-/* CTA Section */
-
-.cta-btn {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.cta-btn:hover,
-.cta-btn:focus-visible {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-}
-
 /* ----- Signup Form Section ----- */
 
 #signup {
