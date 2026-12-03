@@ -60,6 +60,12 @@ h2,
     padding-top: 60px;
 }
 
+@media only screen and (max-width: 576px) {
+    .hero-img {
+       padding-top: 80px; 
+    }
+}
+
 /* Bandname colour emphasis */
 .hero-title > em,
 .band-description > em {
