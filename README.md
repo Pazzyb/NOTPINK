@@ -963,7 +963,7 @@ Source: [Bootstrap Cards Documentation](https://getbootstrap.com/docs/5.3/compon
 
 Usage: Bootstrap card layouts were used to display merchandise products.
 
-### Signup from
+### Signup form
 
 Source: [Code institute - Love Running project](https://github.com/Code-Institute-Solutions/love-running-v3/blob/main/8.1-testing-and-validation/signup.html)
 
