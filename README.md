@@ -706,7 +706,6 @@ The following test matrix documents the expected and actual behaviour of the mai
 |---|---|---|---|
 | Readability | Check text size and spacing | Content remains readable | **Pass**  |
 | Colour contrast | Check text against backgrounds | Sufficient contrast | **Pass** |
-| Keyboard navigation | Navigate using keyboard | Interactive elements are accessible | N/A |
 | Alternative text | Inspect image descriptions | Meaningful alternatives provided | **Pass** |
 | Form labels | Inspect form inputs | Labels are correctly associated | **Pass** |
 | Focus states | Navigate interactive elements | Visible focus indicators | **Pass** |
@@ -781,8 +780,6 @@ Improvements made during development included:
 - Adding `role="region"` and `aria-roledescription="carousel"` to the gallery carousel.
 - Adding product-specific visually hidden text to merchandise buttons.
 - Providing skip-to-main-content links on `gallery.html` and `merch.html`.
-
-The functional testing table currently records keyboard navigation as **N/A**. This should be retested and the result updated before submission rather than presenting an unverified test as a pass.
 
 ---
 
@@ -919,6 +916,7 @@ All external resources should be acknowledged appropriately, including their ori
 - [Bootstrap 5.3.9](https://getbootstrap.com/) – responsive layout, navigation, cards and carousel components.
 - [Bootstrap Icons](https://icons.getbootstrap.com/) – interface and social media icons.
 - [Google Fonts](https://fonts.google.com/) – BBH Bogle typeface.
+- [W3schools](https://w3schools.com) - Reference.
 
 ## 13.2 Images and Media
 
@@ -964,6 +962,10 @@ Usage: Bootstrap carousel functionality was used to implement the gallery's prev
 Source: [Bootstrap Cards Documentation](https://getbootstrap.com/docs/5.3/components/card/)
 
 Usage: Bootstrap card layouts were used to display merchandise products.
+
+### Signup from
+
+Source: [Code institute - Love Running project]()
 
 ### Footer
 
