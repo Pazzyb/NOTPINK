@@ -965,7 +965,9 @@ Usage: Bootstrap card layouts were used to display merchandise products.
 
 ### Signup from
 
-Source: [Code institute - Love Running project]()
+Source: [Code institute - Love Running project](https://github.com/Code-Institute-Solutions/love-running-v3/blob/main/8.1-testing-and-validation/signup.html)
+
+Usage: For adding background image overlayed with signup form.
 
 ### Footer
 
