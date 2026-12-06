@@ -473,7 +473,7 @@ During development, several practical adjustments were made to accommodate the f
 
 - Hero section introducing !NOTPINK.
 - Band description and promotional messaging.
-- Embedded band music video (`assets/video/notpink-video.mp4`) configured with `controls`, `autoplay`, `muted`, and `loop`.
+- Embedded band music video (`assets/video/notpink-video.mp4`) configured with `controls`.
 - Album promotion for *Echoes in the Static*.
 - Spotify album search link.
 - Link to the merchandise page.
