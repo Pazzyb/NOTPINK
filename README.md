@@ -947,7 +947,8 @@ Usage: Bootstrap's responsive `navbar`, `navbar-expand-lg`, `collapse`, and `nav
 
 ### Open Graph Metadata
 
-Source: [The Open Graph Protocol](https://ogp.me/)
+Source: [The Open Graph Protocol](https://ogp.me/) / [DreamPages](https://github.com/Kanareknie/DreamPages)
+      
 
 Usage: Open Graph metadata was added to the homepage to improve social media link previews.
 
@@ -977,6 +978,10 @@ Usage: Bootstrap flexbox and spacing utilities (`d-flex`, `justify-content-cente
 
 All external code and resources have been acknowledged where applicable.
 
+### Readme 
+Source [DreamPages](https://github.com/Kanareknie/DreamPages)
+
+Usage: Use as a source of how to structure a comprehensive readme.
 
 # 14. License
 
