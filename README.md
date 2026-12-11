@@ -450,7 +450,7 @@ During development, several practical adjustments were made to accommodate the f
 
 **Changes made during implementation:**
 
-- **Embedded music video and dedicated album CTA section:** On the homepage, the second full-width media block from the wireframe was developed into an autoplaying, muted, looping band music video (`notpink-video.mp4`) with playback controls, followed by a contrasting light album promotion section featuring the *Echoes in the Static* cover artwork and dual call-to-action buttons (*Listen on Spotify* and *Merch Store*). This gave the album release stronger visual prominence than a plain text block.
+- **Embedded music video and dedicated album CTA section:** On the homepage, the second full-width media block from the wireframe was developed into an embedded band music video (`notpink-video.mp4`) with playback controls and a poster image (`notpink-19.webp`), followed by a contrasting light album promotion section featuring the *Echoes in the Static* cover artwork and dual call-to-action buttons (*Listen on Spotify* and *Merch Store*). This gave the album release stronger visual prominence than a plain text block.
 - **Newsletter overlay styling and mobile spacing:** The wireframe placed the signup panel over a full-width background image. During implementation, a semi-transparent dark card (`rgba(24, 24, 24, 0.78)`) with crisp white borders and responsive padding (`@media (max-width: 576px)`) was added so the form labels and inputs remained legible and unclipped on smaller screens.
 - **Gallery captions and transparent controls:** Beyond the basic image frame shown in the gallery wireframe, semantic `<figure>` and `<figcaption>` slide captions (`1 / 20` – `20 / 20`) and transparent circular Previous/Next controls with purple hover/focus states were added so visitors can navigate all 20 photographs with clear context and without obscuring the imagery.
 - **Fixed-top mobile navigation refinements:** Responsive top padding (`padding-top: 80px` below `576px`) was added to the hero image so the fixed-top navbar does not overlap the photograph, and a lightweight JavaScript click listener was added on `index.html` to close the collapsed mobile menu automatically when a link is selected.
@@ -473,7 +473,7 @@ During development, several practical adjustments were made to accommodate the f
 
 - Hero section introducing !NOTPINK.
 - Band description and promotional messaging.
-- Embedded band music video (`assets/video/notpink-video.mp4`) configured with `controls`.
+- Embedded band music video (`assets/video/notpink-video.mp4`) with playback controls and a poster image (`assets/images/notpink-19.webp`).
 - Album promotion for *Echoes in the Static*.
 - Spotify album search link.
 - Link to the merchandise page.
@@ -553,7 +553,6 @@ Potential improvements include:
 - Introduce product sizes and colour options.
 - Add a dedicated band biography and member profiles.
 - Include tour dates and live-event information.
-- Embed official music or video content.
 - Introduce gallery categories and filtering.
 - Improve social media preview metadata.
 - Add a privacy notice explaining how visitor information is handled.
@@ -861,7 +860,7 @@ The project demonstrates the use of HTML5, CSS3 and Bootstrap to create a respon
 - Building a cohesive dark-and-white rock brand identity accented with stage-lighting purple (`rgba(192, 132, 252, 0.85)`) and custom `BBH Bogle` typography across all three pages.
 - Combining Bootstrap 5.3.9 components (fixed-top navbar, responsive merchandise grid, and 20-slide carousel) with custom CSS in `assets/css/styles.css` rather than relying solely on defaults.
 - Achieving **0 HTML errors**, **0 CSS errors**, and **100/100 Lighthouse Accessibility** across every page on both desktop and mobile.
-- Adding engaging multimedia, including the looping muted band music video and 20 captioned gallery photographs.
+- Adding engaging multimedia, including the embedded band music video with playback controls and 20 captioned gallery photographs.
 
 ### Challenges Encountered
 
