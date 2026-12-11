@@ -926,7 +926,7 @@ The following table documents their original sources.
 
 | Asset / File | Original Source | Author / Licence |
 |---|---|---|
-| `notpink-01.webp` to `notpink-22.webp` | AI-generated using Gemini Image | Created by the project author using Gemini Image (educational use) |
+| `notpink-01.webp` to `notpink-23.webp` | AI-generated using Gemini Image | Created by the project author using Gemini Image (educational use) |
 | `notpink-photo.webp` | AI-generated using Gemini Image | Created by the project author using Gemini Image (educational use) |
 | `notpink-rooftop.webp` | AI-generated using Gemini Image | Created by the project author using Gemini Image (educational use) |
 | `notpink-bw-photo.webp` | AI-generated using Gemini Image | Created by the project author using Gemini Image (educational use) |
